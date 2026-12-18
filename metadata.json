@@ -1,0 +1,6 @@
+{
+  "name": "All Care Fencing",
+  "description": "Trusted fencing contractor in Dromana and the Mornington Peninsula with over 20 years of industry experience. Colorbond, timber, pool fencing, automatic gates and retaining walls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
